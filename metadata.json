@@ -1,0 +1,6 @@
+{
+  "name": "POLY.",
+  "description": "Music in motion — live-loop production studio with geometric instruments, ORBIT mode, multitrack arrangement, mixing, and POLY BRAIN AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
